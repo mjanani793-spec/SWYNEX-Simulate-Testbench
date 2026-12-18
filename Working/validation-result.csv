@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,Pending,Pending,simulation-output.txt
+T02,Missing or empty input,X,Pending,Pending,simulation-output.txt
+T03,Constraint violation,X,Pending,Pending,simulation-output.txt
