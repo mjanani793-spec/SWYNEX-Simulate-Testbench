@@ -1,0 +1,7 @@
+field_name,data_type,description,example
+case_id,String,Unique test case identifier,101
+reset,Binary,Active-high reset signal,0
+enable,Binary,Enable control signal,1
+input_a,Binary,First digital input,1
+input_b,Binary,Second digital input,1
+expected_output,Binary,Expected controller output,1
