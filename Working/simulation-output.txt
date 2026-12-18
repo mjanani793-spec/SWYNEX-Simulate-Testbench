@@ -1,0 +1,9 @@
+SWYNEX Internship - Task 3
+Project: Verilog Testbench Simulation
+
+Simulation Tool: Icarus Verilog
+Design File: digital_controller.v
+Testbench File: digital_controller_tb.v
+
+Simulation Status: Pending
+Test Results: Awaiting simulation execution.
